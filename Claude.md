@@ -112,6 +112,8 @@ Auto-created by trigger `on_auth_user_created` from sign-up metadata
 **commutes** — `id`, `driver_id → profiles`, `origin_address`, `origin_lat`, `origin_lng`,
 `dest_address`, `dest_lat`, `dest_lng`, `departure_time timestamptz`, `seats_available int`,
 `rate_per_km numeric(5,2)` (default 0.10), `route_polyline text`, `total_distance_m int`,
+`base_route_polyline text`, `base_distance_m int` (migration 002 — the driver-only route;
+`route_polyline`/`total_distance_m` change when passengers are accepted, the base stays),
 `status` ∈ `active | completed | cancelled`, `created_at`.
 
 **ride_requests** — `id`, `commute_id → commutes`, `passenger_id → profiles`,
