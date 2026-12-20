@@ -52,3 +52,7 @@ env.json
 ios/Flutter/Secrets.xcconfig
 android/local.properties
 .env
+
+#Claude
+Claude.md
+claude/
